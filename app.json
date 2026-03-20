@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Travel Diary",
+    "slug": "device-features-react-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow Travel Diary to use your camera to capture travel photos.",
+        "NSPhotoLibraryUsageDescription": "Allow Travel Diary to access your photo library so you can choose travel photos.",
+        "NSLocationWhenInUseUsageDescription": "Allow Travel Diary to use your location to detect the address of your travel entry."
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Travel Diary to access your photos so you can add a travel entry.",
+          "cameraPermission": "Allow Travel Diary to access your camera so you can capture a travel entry photo."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Travel Diary to access your location to detect the address of your travel entry."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#ffffff"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "replace-with-your-own-eas-project-id-if-needed"
+      }
+    }
+  }
+}
